@@ -1,0 +1,12 @@
+{
+  "schema": "atlantis-gallery-publication/1",
+  "approval_digest": "62a7f9f30befe7ed457503f6558641ddb7b5b29a458a23551756cbbc92cdbd5b",
+  "files": [
+    {
+      "file": "preview/fastener.glb",
+      "bytes": 25933940,
+      "sha256": "caa962a42d605e88fbe01f42329787d04debda4a2d4bbb1b116d06753b56605c",
+      "destination": "creator-pages"
+    }
+  ]
+}
